@@ -1,0 +1,11 @@
+*.apk
+*.aab
+*.jks
+*.keystore
+_bak/
+*_bak
+*.bak
+*.bak_*
+*.tmp
+_SECRETS*
+.env
